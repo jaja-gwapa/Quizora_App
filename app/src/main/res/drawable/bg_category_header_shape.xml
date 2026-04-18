@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+	android:width="360dp"
+	android:height="260dp"
+	android:viewportWidth="360"
+	android:viewportHeight="260">
+	<!-- Solid blue header with soft curved bottom edge -->
+	<path
+		android:fillColor="#7FB4F5"
+		android:pathData="M0,0 H360 V212 C290,252 70,252 0,212 Z" />
+</vector>

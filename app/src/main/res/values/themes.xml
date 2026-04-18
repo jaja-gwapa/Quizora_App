@@ -1,0 +1,30 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+	<!-- Base application theme. -->
+	<!-- Light only: DayNight was forcing dark Material styling on the login screen in system dark mode. -->
+	<style name="Theme.MyApplication.NoActionBar" parent="Theme.MaterialComponents.Light.NoActionBar">
+		<item name="colorPrimary">@color/login_primary</item>
+		<item name="colorPrimaryVariant">@color/login_primary_dark</item>
+		<item name="colorOnPrimary">@color/white</item>
+		<item name="colorSecondary">@color/teal_200</item>
+		<item name="colorSecondaryVariant">@color/teal_700</item>
+		<item name="colorOnSecondary">@color/black</item>
+		<item name="android:statusBarColor" tools:targetApi="l">@color/login_screen_bg</item>
+		<item name="android:navigationBarColor">@color/login_screen_bg</item>
+		<item name="android:windowBackground">@color/login_screen_bg</item>
+		<item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+	</style>
+
+	<style name="Theme.MyApplication" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+		<!-- Primary brand color. -->
+		<item name="colorPrimary">@color/purple_500</item>
+		<item name="colorPrimaryVariant">@color/purple_700</item>
+		<item name="colorOnPrimary">@color/white</item>
+		<!-- Secondary brand color. -->
+		<item name="colorSecondary">@color/teal_200</item>
+		<item name="colorSecondaryVariant">@color/teal_700</item>
+		<item name="colorOnSecondary">@color/black</item>
+		<!-- Status bar color. -->
+		<item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+		<!-- Customize your theme here. -->
+	</style>
+</resources>

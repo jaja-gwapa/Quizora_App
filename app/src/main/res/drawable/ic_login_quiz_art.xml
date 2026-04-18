@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+	android:width="200dp"
+	android:height="140dp"
+	android:viewportWidth="200"
+	android:viewportHeight="140">
+	<!-- Soft blobs -->
+	<path
+		android:fillAlpha="0.22"
+		android:fillColor="#38BDF8"
+		android:pathData="M48,28 C72,12 98,18 108,40 C118,62 98,88 68,90 C38,92 12,72 18,48 C24,24 32,36 48,28 Z" />
+	<path
+		android:fillAlpha="0.18"
+		android:fillColor="#60A5FA"
+		android:pathData="M158,22 C178,28 188,48 178,68 C168,88 142,96 124,82 C106,68 108,42 128,28 C138,20 148,18 158,22 Z" />
+	<!-- Plus accents -->
+	<path
+		android:fillAlpha="0.35"
+		android:fillColor="#93C5FD"
+		android:pathData="M24,96 L28,96 L28,100 L24,100 Z M22,98 L30,98 L30,100 L22,100 Z" />
+	<path
+		android:fillAlpha="0.35"
+		android:fillColor="#93C5FD"
+		android:pathData="M172,88 L176,88 L176,92 L172,92 Z M170,90 L178,90 L178,92 L170,92 Z" />
+	<!-- Browser / quiz card -->
+	<path
+		android:fillColor="#60A5FA"
+		android:pathData="M20,24 L180,24 Q188,24 188,32 L188,108 Q188,116 180,116 L20,116 Q12,116 12,108 L12,32 Q12,24 20,24 Z" />
+	<!-- Title bar -->
+	<path
+		android:fillColor="#FFFFFF"
+		android:pathData="M28,36 L172,36 L172,46 L28,46 Z" />
+	<!-- QUIZ label (bold block letters) -->
+	<path
+		android:fillColor="#1D4ED8"
+		android:pathData="M36,52 L44,52 L48,60 L52,52 L60,52 L53,66 L60,80 L52,80 L48,72 L44,80 L36,80 L43,66 Z" />
+	<path
+		android:fillColor="#1D4ED8"
+		android:pathData="M64,52 L72,52 L72,80 L64,80 Z" />
+	<path
+		android:fillColor="#1D4ED8"
+		android:pathData="M76,52 L92,52 L92,58 L84,58 L84,62 L90,62 L90,68 L84,68 L84,74 L92,74 L92,80 L76,80 Z" />
+	<path
+		android:fillColor="#1D4ED8"
+		android:pathData="M96,52 L104,52 L110,66 L110,52 L118,52 L118,80 L109,80 L103,66 L103,80 L96,80 Z" />
+	<!-- Checklist lines -->
+	<path
+		android:fillColor="#BFDBFE"
+		android:pathData="M36,88 L104,88 L104,94 L36,94 Z" />
+	<path
+		android:fillColor="#BFDBFE"
+		android:pathData="M36,98 L88,98 L88,104 L36,104 Z" />
+	<!-- Question mark circle -->
+	<path
+		android:fillColor="#FFFFFF"
+		android:pathData="M128,62 m-10,0 a10,10 0 1,1 20,0 a10,10 0 1,1 -20,0" />
+	<path
+		android:fillColor="#60A5FA"
+		android:pathData="M128,55c2.5,0 4,1.2 4,3.2c0,1.4 -0.8,2.2 -2.2,3l-0.5,0.3v1.5h-2v-2.2c0,-0.8 0.4,-1.3 1.4,-1.8c0.7,-0.4 1.1,-0.8 1.1,-1.4c0,-0.9 -0.7,-1.4 -1.8,-1.4c-1.2,0 -1.9,0.6 -1.9,1.7h-2c0,-2.2 1.6,-3.3 4,-3.3z M128,71.5a1.5,1.5 0 1,1 0.01,0z" />
+	<!-- Number box -->
+	<path
+		android:fillColor="#FBBF24"
+		android:pathData="M152,54 L170,54 L170,72 L152,72 Z" />
+	<path
+		android:fillColor="#FFFFFF"
+		android:pathData="M158,58 L164,58 L164,68 L158,68 L158,64 L162,64 L162,62 L158,62 Z" />
+</vector>

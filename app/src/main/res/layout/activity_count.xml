@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:background="@color/login_screen_bg"
+	android:paddingStart="24dp"
+	android:paddingEnd="24dp">
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:gravity="center_horizontal"
+		android:orientation="vertical">
+
+		<TextView
+			android:id="@+id/text"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:gravity="center"
+			android:text="Get ready for the game | easy level"
+			android:textColor="@color/login_primary"
+			android:textSize="36sp"
+			android:textStyle="bold" />
+
+		<TextView
+			android:id="@+id/count"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="16dp"
+			android:text="3"
+			android:textColor="#22C55E"
+			android:textSize="56sp"
+			android:textStyle="bold" />
+	</LinearLayout>
+
+	<include
+		layout="@layout/include_nav_back"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="start|top"
+		android:layout_marginStart="4dp"
+		android:layout_marginTop="8dp" />
+
+</FrameLayout>

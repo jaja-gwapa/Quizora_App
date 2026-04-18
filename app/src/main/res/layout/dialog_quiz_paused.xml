@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="QUIZ PAUSED"
+        android:textSize="42sp" />
+
+    <TextView
+        android:id="@+id/pauseResumeAction"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:text="RESUME QUIZ \u203a"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/pauseNewQuizAction"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:text="RESTART GAME \u203a"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/pauseExitAction"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:text="EXIT QUIZ \u203a"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/pauseDashboardAction"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:text="DASHBOARD \u203a"
+        android:textSize="20sp" />
+
+</LinearLayout>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:background="@color/white"
+	android:gravity="center_horizontal"
+	android:orientation="vertical"
+	android:paddingStart="24dp"
+	android:paddingTop="24dp"
+	android:paddingEnd="24dp"
+	android:paddingBottom="24dp">
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:orientation="horizontal">
+
+		<include layout="@layout/include_nav_back" />
+	</LinearLayout>
+
+	<TextView
+		android:id="@+id/selectedCategoryTitle"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="132dp"
+		android:text="General Knowledge"
+		android:textColor="#334155"
+		android:textSize="20sp"
+		android:textStyle="bold"
+		android:visibility="gone" />
+
+	<Spinner
+		android:id="@+id/levelSpinner"
+		android:layout_width="140dp"
+		android:layout_height="40dp"
+		android:layout_marginTop="24dp"
+		android:background="@drawable/bg_level_dropdown"
+		android:dropDownVerticalOffset="4dp"
+		android:gravity="center"
+		android:paddingStart="14dp"
+		android:paddingEnd="14dp"
+		android:spinnerMode="dropdown" />
+
+	<Spinner
+		android:id="@+id/typeSpinner"
+		android:layout_width="180dp"
+		android:layout_height="40dp"
+		android:layout_marginTop="16dp"
+		android:background="@drawable/bg_level_dropdown"
+		android:dropDownVerticalOffset="4dp"
+		android:gravity="center"
+		android:paddingStart="14dp"
+		android:paddingEnd="14dp"
+		android:spinnerMode="dropdown" />
+
+	<Spinner
+		android:id="@+id/questionCountSpinner"
+		android:layout_width="145dp"
+		android:layout_height="40dp"
+		android:layout_marginTop="16dp"
+		android:background="@drawable/bg_level_dropdown"
+		android:dropDownVerticalOffset="4dp"
+		android:gravity="center"
+		android:paddingStart="14dp"
+		android:paddingEnd="14dp"
+		android:spinnerMode="dropdown" />
+
+	<com.google.android.material.button.MaterialButton
+		android:id="@+id/startQuizButton"
+		style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+		android:layout_width="132dp"
+		android:layout_height="42dp"
+		android:layout_marginTop="26dp"
+		android:insetTop="0dp"
+		android:insetBottom="0dp"
+		android:text="START QUIZ"
+		android:textAllCaps="true"
+		android:textColor="@color/white"
+		android:textSize="13sp"
+		android:textStyle="bold"
+		app:backgroundTint="#6A4EB1"
+		app:cornerRadius="999dp"
+		app:icon="@android:drawable/presence_online"
+		app:iconGravity="textStart"
+		app:iconPadding="6dp"
+		app:iconTint="@color/white"
+		app:rippleColor="#40FFFFFF" />
+
+	<ImageView
+		android:id="@+id/levelBottomArt"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_marginTop="22dp"
+		android:layout_weight="1"
+		android:adjustViewBounds="true"
+		android:contentDescription="@string/login_hero_content_description"
+		android:scaleType="fitCenter"
+		android:src="@drawable/quiz" />
+
+</LinearLayout>

@@ -1,0 +1,30 @@
+<resources>
+	<string name="app_name">QUIZORA APP</string>
+	<string name="welcome_logo_content_description">App logo. Tap anywhere to continue.</string>
+	<string name="nav_back_content_description">Back</string>
+	<string name="category_profile_to_dashboard">Open profile dashboard</string>
+	<string name="login_title">Login Now</string>
+	<string name="login_subtitle">Please enter the details below to continue.</string>
+	<string name="login_email_hint">youremail@email.com</string>
+	<string name="login_password_hint">Password</string>
+	<string name="login_forgot_password">Forgot Password ?</string>
+	<string name="login_button">LOGIN</string>
+	<string name="login_no_account">Don’t have an account ? </string>
+	<string name="login_register_link">Register</string>
+	<string name="login_hero_content_description">Quiz app illustration</string>
+	<string name="register_title">Create an Account</string>
+	<string name="register_subtitle">Please fill in the details below to sign up.</string>
+	<string name="register_name_hint">Full Name</string>
+	<string name="register_confirm_password_hint">Confirm Password</string>
+	<string name="register_button">SIGN UP</string>
+	<string name="register_have_account">Already have an account ? </string>
+	<string name="register_login_link">Login</string>
+	<string name="forgot_password_title">Forgot Password</string>
+	<string name="forgot_password_subtitle">Please enter your email address to reset your password.</string>
+	<string name="forgot_password_button">RESET PASSWORD</string>
+	<string name="forgot_password_remember">Remember your password ? </string>
+	<string name="social_facebook">Facebook login</string>
+	<string name="social_google">Google login</string>
+	<string name="social_apple">Apple login</string>
+	<string name="social_login_with">Log In With</string>
+</resources>
